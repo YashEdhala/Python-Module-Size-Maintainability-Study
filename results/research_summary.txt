@@ -1,0 +1,48 @@
+
+RESEARCH ANALYSIS SUMMARY
+=========================
+
+Research title:
+Empirical Investigation of the Effect of Module Size on
+Software Maintainability for Python Software Systems
+
+Student: Yeswanth Sai Edhala
+Repositories: requests, flask, click, attrs, rich
+
+Raw modules collected: 179
+Cleaned modules: 179
+Zero-SLOC exclusions: 0
+MI calculation failures: 0
+Zero Halstead Volume modules: 45
+
+Primary SLOC-MI relationship:
+Pearson r = -0.3414389817024969
+Pearson p = 2.9042179826565203e-06
+Spearman rho = -0.4601163226680043
+Spearman p = 9.177374309936249e-11
+Sample size = 179
+
+Bootstrap 95% interval for Spearman:
+-0.6213148794913603 to -0.29266516912723495
+
+Equal-weight repository Spearman summary:
+-0.869135676403195
+
+INTERPRETATION AND LIMITATIONS:
+Radon's Maintainability Index is not independent of module size.
+Radon 6.0.1 calculates MI using Halstead Volume, aggregate
+cyclomatic complexity, LLOC, and comment percentage. Therefore,
+the LLOC-MI relationship has direct mathematical coupling.
+SLOC also influences the comment-percentage term. Interpret
+these associations cautiously; correlation does not establish
+causation.
+
+Zero-Halstead modules are retained in the main dataset and
+analyzed separately as a sensitivity subset. Radon's MI
+calculation can return 100 when Halstead Volume or its size
+input is non-positive.
+
+The equal-weight repository summary is descriptive, not a
+formal meta-analysis.
+
+Collection timestamp: 2026-12-10T08:35:27.367237+00:00

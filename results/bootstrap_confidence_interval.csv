@@ -1,0 +1,2 @@
+relationship,method,iterations,confidence_level,lower_bound,upper_bound
+SLOC vs Maintainability Index,Bootstrap percentile interval,2000,95%,-0.6213148794913603,-0.29266516912723495

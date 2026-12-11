@@ -1,0 +1,52 @@
+{
+    "student": "Yeswanth Sai Edhala",
+    "project": "Python_Module_Size_Maintainability_Study",
+    "research_title": "Empirical Investigation of the Effect of Module Size on Software Maintainability for Python Software Systems",
+    "collection_date": "2026-12-10T08:35:27.367237+00:00",
+    "python_version": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+    "pandas_version": "2.2.3",
+    "numpy_version": "2.4.6",
+    "radon_version": "6.0.1",
+    "repositories": [
+        {
+            "repository": "requests",
+            "url": "https://github.com/psf/requests.git",
+            "pinned_commit": "76dfda3dbbe33933fa68700320ad889a3b97aa6a",
+            "actual_commit": "76dfda3dbbe33933fa68700320ad889a3b97aa6a",
+            "collection_date": "2026-12-10T08:35:27.367237+00:00"
+        },
+        {
+            "repository": "flask",
+            "url": "https://github.com/pallets/flask.git",
+            "pinned_commit": "49943b5a94413a530761350f04e896f76e8d620e",
+            "actual_commit": "49943b5a94413a530761350f04e896f76e8d620e",
+            "collection_date": "2026-12-10T08:35:27.367237+00:00"
+        },
+        {
+            "repository": "click",
+            "url": "https://github.com/pallets/click.git",
+            "pinned_commit": "656c391b60c93f2cb052967f7e9c66a8d678900d",
+            "actual_commit": "656c391b60c93f2cb052967f7e9c66a8d678900d",
+            "collection_date": "2026-12-10T08:35:27.367237+00:00"
+        },
+        {
+            "repository": "attrs",
+            "url": "https://github.com/python-attrs/attrs.git",
+            "pinned_commit": "024bf0140284fa1c8134d3b0e2d950438c54ee4a",
+            "actual_commit": "024bf0140284fa1c8134d3b0e2d950438c54ee4a",
+            "collection_date": "2026-12-10T08:35:27.367237+00:00"
+        },
+        {
+            "repository": "rich",
+            "url": "https://github.com/Textualize/rich.git",
+            "pinned_commit": "3a109ccdffe5b2d0e30684a304fbd388e99ce57b",
+            "actual_commit": "3a109ccdffe5b2d0e30684a304fbd388e99ce57b",
+            "collection_date": "2026-12-10T08:35:27.367237+00:00"
+        }
+    ],
+    "raw_module_count": 179,
+    "cleaned_module_count": 179,
+    "zero_sloc_excluded": 0,
+    "mi_failure_excluded": 0,
+    "zero_halstead_modules": 45
+}
